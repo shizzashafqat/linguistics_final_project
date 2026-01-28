@@ -1,0 +1,350 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 149.28108843537416 
+tiers? <exists> 
+size = 3 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "word" 
+        xmin = 0 
+        xmax = 149.28108843537416 
+        intervals: size = 71 
+        intervals [1]:
+            xmin = 0 
+            xmax = 73.4042497568405 
+            text = "section 1" 
+        intervals [2]:
+            xmin = 73.4042497568405 
+            xmax = 78.98751506388952 
+            text = "" 
+        intervals [3]:
+            xmin = 78.98751506388952 
+            xmax = 82.41723518107678 
+            text = "s1" 
+        intervals [4]:
+            xmin = 82.41723518107678 
+            xmax = 83.3743663765709 
+            text = "" 
+        intervals [5]:
+            xmin = 83.3743663765709 
+            xmax = 88.16002235404149 
+            text = "s2" 
+        intervals [6]:
+            xmin = 88.16002235404149 
+            xmax = 88.71834888474639 
+            text = "" 
+        intervals [7]:
+            xmin = 88.71834888474639 
+            xmax = 91.90878620306012 
+            text = "s3" 
+        intervals [8]:
+            xmin = 91.90878620306012 
+            xmax = 92.84162275959459 
+            text = "" 
+        intervals [9]:
+            xmin = 92.84162275959459 
+            xmax = 92.96632870018512 
+            text = "" 
+        intervals [10]:
+            xmin = 92.96632870018512 
+            xmax = 96.2918204492661 
+            text = "s4" 
+        intervals [11]:
+            xmin = 96.2918204492661 
+            xmax = 97.24789932712687 
+            text = "" 
+        intervals [12]:
+            xmin = 97.24789932712687 
+            xmax = 100.36554784189028 
+            text = "s5" 
+        intervals [13]:
+            xmin = 100.36554784189028 
+            xmax = 100.98907754484297 
+            text = "" 
+        intervals [14]:
+            xmin = 100.98907754484297 
+            xmax = 104.81339305628609 
+            text = "s6*" 
+        intervals [15]:
+            xmin = 104.81339305628609 
+            xmax = 105.88728400929833 
+            text = "" 
+        intervals [16]:
+            xmin = 105.88728400929833 
+            xmax = 108.67238334915365 
+            text = "s7" 
+        intervals [17]:
+            xmin = 108.67238334915365 
+            xmax = 109.70308382583869 
+            text = "" 
+        intervals [18]:
+            xmin = 109.70308382583869 
+            xmax = 112.61288910628454 
+            text = "s8" 
+        intervals [19]:
+            xmin = 112.61288910628454 
+            xmax = 113.44426204355479 
+            text = "" 
+        intervals [20]:
+            xmin = 113.44426204355479 
+            xmax = 117.39328349558843 
+            text = "s9*" 
+        intervals [21]:
+            xmin = 117.39328349558843 
+            xmax = 120.77736317137524 
+            text = "" 
+        intervals [22]:
+            xmin = 120.77736317137524 
+            xmax = 121.39315678715164 
+            text = "aam" 
+        intervals [23]:
+            xmin = 121.39315678715164 
+            xmax = 121.45302561090767 
+            text = "" 
+        intervals [24]:
+            xmin = 121.45302561090767 
+            xmax = 122.09447729400809 
+            text = "anda" 
+        intervals [25]:
+            xmin = 122.09447729400809 
+            xmax = 122.36816334546427 
+            text = "" 
+        intervals [26]:
+            xmin = 122.36816334546427 
+            xmax = 123.02672040678068 
+            text = "bhaloo" 
+        intervals [27]:
+            xmin = 123.02672040678068 
+            xmax = 123.41330282663728 
+            text = "" 
+        intervals [28]:
+            xmin = 123.41330282663728 
+            xmax = 123.87514803846958 
+            text = "pyara" 
+        intervals [29]:
+            xmin = 123.87514803846958 
+            xmax = 124.49949434335397 
+            text = "" 
+        intervals [30]:
+            xmin = 124.49949434335397 
+            xmax = 125.17515678288642 
+            text = "chashma" 
+        intervals [31]:
+            xmin = 125.17515678288642 
+            xmax = 125.22590597734118 
+            text = "" 
+        intervals [32]:
+            xmin = 125.22590597734118 
+            xmax = 125.72788851258407 
+            text = "dhaant (teeth) " 
+        intervals [33]:
+            xmin = 125.72788851258407 
+            xmax = 125.98967510354407 
+            text = "" 
+        intervals [34]:
+            xmin = 125.98967510354407 
+            xmax = 126.4322833604249 
+            text = "doodh" 
+        intervals [35]:
+            xmin = 126.4322833604249 
+            xmax = 128.00121424920872 
+            text = "" 
+        intervals [36]:
+            xmin = 128.00121424920872 
+            xmax = 128.47081081443594 
+            text = "dhuwan" 
+        intervals [37]:
+            xmin = 128.47081081443594 
+            xmax = 129.3608340526649 
+            text = "" 
+        intervals [38]:
+            xmin = 129.3608340526649 
+            xmax = 129.90060021959272 
+            text = "zameen" 
+        intervals [39]:
+            xmin = 129.90060021959272 
+            xmax = 130.24106125463766 
+            text = "" 
+        intervals [40]:
+            xmin = 130.24106125463766 
+            xmax = 130.75653794405375 
+            text = "khayal" 
+        intervals [41]:
+            xmin = 130.75653794405375 
+            xmax = 131.22725460032802 
+            text = "" 
+        intervals [42]:
+            xmin = 131.22725460032802 
+            xmax = 131.88307049314534 
+            text = "kitaab" 
+        intervals [43]:
+            xmin = 131.88307049314534 
+            xmax = 133.05790593584115 
+            text = "" 
+        intervals [44]:
+            xmin = 133.05790593584115 
+            xmax = 133.5571896402494 
+            text = "koora*" 
+        intervals [45]:
+            xmin = 133.5571896402494 
+            xmax = 134.39638225686429 
+            text = "" 
+        intervals [46]:
+            xmin = 134.39638225686429 
+            xmax = 134.7283384495249 
+            text = "koora" 
+        intervals [47]:
+            xmin = 134.7283384495249 
+            xmax = 135.89599905807188 
+            text = "" 
+        intervals [48]:
+            xmin = 135.89599905807188 
+            xmax = 136.40607808581868 
+            text = "gae" 
+        intervals [49]:
+            xmin = 136.40607808581868 
+            xmax = 136.60039390591268 
+            text = "" 
+        intervals [50]:
+            xmin = 136.60039390591268 
+            xmax = 136.9512419144158 
+            text = "khuwab" 
+        intervals [51]:
+            xmin = 136.9512419144158 
+            xmax = 137.47542187890807 
+            text = "" 
+        intervals [52]:
+            xmin = 137.47542187890807 
+            xmax = 138.02058570750518 
+            text = "garam" 
+        intervals [53]:
+            xmin = 138.02058570750518 
+            xmax = 138.6946363347324 
+            text = "" 
+        intervals [54]:
+            xmin = 138.6946363347324 
+            xmax = 139.19122120830602 
+            text = "haati*" 
+        intervals [55]:
+            xmin = 139.19122120830602 
+            xmax = 140.05342731174724 
+            text = "" 
+        intervals [56]:
+            xmin = 140.05342731174724 
+            xmax = 140.63454358199982 
+            text = "chawal" 
+        intervals [57]:
+            xmin = 140.63454358199982 
+            xmax = 140.9918431989885 
+            text = "" 
+        intervals [58]:
+            xmin = 140.9918431989885 
+            xmax = 141.52351287341244 
+            text = "jugnu" 
+        intervals [59]:
+            xmin = 141.52351287341244 
+            xmax = 141.85590474582045 
+            text = "" 
+        intervals [60]:
+            xmin = 141.85590474582045 
+            xmax = 142.44964752944108 
+            text = "roshni" 
+        intervals [61]:
+            xmin = 142.44964752944108 
+            xmax = 143.3689495569707 
+            text = "" 
+        intervals [62]:
+            xmin = 143.3689495569707 
+            xmax = 143.77917184383585 
+            text = "subha" 
+        intervals [63]:
+            xmin = 143.77917184383585 
+            xmax = 143.9060168930639 
+            text = "" 
+        intervals [64]:
+            xmin = 143.9060168930639 
+            xmax = 144.35132398077937 
+            text = "safaid*" 
+        intervals [65]:
+            xmin = 144.35132398077937 
+            xmax = 144.476695248814 
+            text = "" 
+        intervals [66]:
+            xmin = 144.476695248814 
+            xmax = 145.10552283328494 
+            text = "larki" 
+        intervals [67]:
+            xmin = 145.10552283328494 
+            xmax = 145.89832201723627 
+            text = "" 
+        intervals [68]:
+            xmin = 145.89832201723627 
+            xmax = 146.63780166592738 
+            text = "raasta" 
+        intervals [69]:
+            xmin = 146.63780166592738 
+            xmax = 146.9567381985259 
+            text = "" 
+        intervals [70]:
+            xmin = 146.9567381985259 
+            xmax = 147.46141956460343 
+            text = "milna" 
+        intervals [71]:
+            xmin = 147.46141956460343 
+            xmax = 149.28108843537416 
+            text = "" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "sound" 
+        xmin = 0 
+        xmax = 149.28108843537416 
+        intervals: size = 3 
+        intervals [1]:
+            xmin = 0 
+            xmax = 102.09132862997625 
+            text = "" 
+        intervals [2]:
+            xmin = 102.09132862997625 
+            xmax = 102.73731235246233 
+            text = "dhoka" 
+        intervals [3]:
+            xmin = 102.73731235246233 
+            xmax = 149.28108843537416 
+            text = "" 
+    item [3]:
+        class = "IntervalTier" 
+        name = "vowel" 
+        xmin = 0 
+        xmax = 149.28108843537416 
+        intervals: size = 7 
+        intervals [1]:
+            xmin = 0 
+            xmax = 102.08639255507909 
+            text = "" 
+        intervals [2]:
+            xmin = 102.08639255507909 
+            xmax = 102.24213699568165 
+            text = """d""" 
+        intervals [3]:
+            xmin = 102.24213699568165 
+            xmax = 102.28234373602785 
+            text = "" 
+        intervals [4]:
+            xmin = 102.28234373602785 
+            xmax = 102.34124709424692 
+            text = """k""" 
+        intervals [5]:
+            xmin = 102.34124709424692 
+            xmax = 102.35136036961073 
+            text = "" 
+        intervals [6]:
+            xmin = 102.35136036961073 
+            xmax = 102.73161952328972 
+            text = "a" 
+        intervals [7]:
+            xmin = 102.73161952328972 
+            xmax = 149.28108843537416 
+            text = "" 

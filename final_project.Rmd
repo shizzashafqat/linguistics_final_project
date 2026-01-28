@@ -1,0 +1,157 @@
+---
+title: "Lab1_Vowels"
+author: "Your Name"
+date: "2025-04-29"
+output:
+  html_document: default
+  pdf_document: default
+---
+
+```{r, include=FALSE}
+# Set global chunk options
+knitr::opts_chunk$set(
+  echo = TRUE,
+  warning = FALSE,
+  message = FALSE
+)
+
+# Load necessary libraries
+library(tidyverse)    # For data manipulation and visualization
+library(readr)        # For reading data
+library(ggplot2)      # For plotting
+library(ggrepel)      # For better label placement in plots
+library(stringr)      # For string manipulation
+
+```
+
+```{r}
+# Define the path to the Urdu data folder
+urdu_data_path <- "urdu"
+
+# Check if the directory exists
+if (!dir.exists(urdu_data_path)) {
+  stop(paste("The directory", urdu_data_path, "does not exist. Please check the path."))
+}
+
+# List all .txt files in the Urdu data directory
+urdu_file_list <- list.files(path = urdu_data_path, pattern = "\\.txt$", full.names = TRUE)
+
+# Check if there are any .txt files
+if (length(urdu_file_list) == 0) {
+  stop("No .txt files found in the specified Urdu data directory.")
+}
+
+# Function to read individual Urdu files
+read_urdu_formant_file <- function(urdu_file) {
+  # Read all lines from the file
+  urdu_lines <- read_lines(urdu_file)
+  
+  # Extract comment lines (lines starting with '#') and remove the '#' symbol
+  comment_urdu_lines <- urdu_lines[str_starts(urdu_lines, "#")]
+  comment_urdu_text <- if(length(comment_urdu_lines) > 0){
+    paste(str_remove(comment_urdu_lines, "^#\\s*"), collapse = " ")
+  } else {
+    NA
+  }
+  
+  # Read the data, skipping comment lines
+  urdu_data <- tryCatch({
+    read_table(urdu_file, comment = "#", col_types = cols(
+      Time_s = col_double(),
+      F1_Hz = col_double(),
+      F2_Hz = col_double(),
+      F3_Hz = col_double(),
+      F4_Hz = col_double()
+    ))
+  }, error = function(e) {
+    warning(paste("Error parsing columns in file:", basename(urdu_file), "\n", e))
+    return(NULL)
+  })
+  
+  # If data reading failed, skip this file
+  if (is.null(urdu_data)) {
+    return(NULL)
+  }
+  
+  # Check if expected columns are present
+  expected_cols <- c("Time_s", "F1_Hz", "F2_Hz", "F3_Hz", "F4_Hz")
+  if (!all(expected_cols %in% names(urdu_data))) {
+    warning(paste("Columns in file", basename(urdu_file), "do not match expected columns:", paste(expected_cols, collapse = ", ")))
+    return(NULL)
+  }
+  
+  # Extract vowel and part information based on filename convention
+  urdu_file_info <- str_remove(basename(urdu_file), "\\.txt$")
+  
+  # Handle monophthongs, diphthongs, and repeated vowels
+  if (str_detect(urdu_file_info, "_2")) {
+    # Repeated vowel (e.g., "a_2_word_urdu.txt")
+    parts <- str_split_fixed(urdu_file_info, "_", 2)
+    vowel_base <- parts[1]  # e.g., "a"
+    is_repeated_vowel <- TRUE
+    vowel <- vowel_base
+    part <- "2"
+  } else if (str_detect(urdu_file_info, "_")) {
+    # Diphthong (e.g., "e_word_urdu.txt" and "a_word_urdu.txt")
+    parts <- str_split_fixed(urdu_file_info, "_", 2)
+    vowel_base <- parts[1]  # e.g., "e"
+    part <- parts[2]        # e.g., "word"
+    is_repeated_vowel <- FALSE
+    vowel <- vowel_base
+  } else {
+    # Monophthong (e.g., "aam_urdu.txt")
+    vowel <- urdu_file_info      # e.g., "aam"
+    part <- NA
+    is_repeated_vowel <- FALSE
+  }
+  
+  # Add metadata to the data frame
+  urdu_data <- urdu_data %>%
+    mutate(
+      Vowel = vowel,
+      Part = part,
+      Is_Repeated_Vowel = is_repeated_vowel,
+      File = basename(urdu_file),
+      Comment = comment_urdu_text
+    )
+  
+  return(urdu_data)
+}
+
+# Read all Urdu files and combine into a single data frame
+urdu_formant_data_raw <- urdu_file_list %>%
+  map_dfr(~ {
+    tryCatch(
+      read_urdu_formant_file(.x),
+      error = function(e) {
+        warning(paste("Error reading file:", .x, "\n", e))
+        NULL
+      }
+    )
+  })
+
+# Check if any Urdu data was read
+if (nrow(urdu_formant_data_raw) == 0) {
+  stop("No Urdu data was successfully read. Please check the file formats and paths.")
+}
+
+# Rearrange Urdu columns to the desired order
+urdu_formant_data_raw <- urdu_formant_data_raw %>%
+  select(
+    Vowel,
+    Part,
+    Time_s,
+    F1_Hz,
+    F2_Hz,
+    F3_Hz,
+    F4_Hz,
+    Is_Repeated_Vowel,
+    File,
+    Comment
+  )
+
+# View the first few rows of the Urdu raw data
+print(urdu_formant_data_raw)
+
+```
+

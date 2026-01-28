@@ -1,0 +1,30 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# R workspace and history
+.RData
+.Rhistory
+.Rproj.user/
+
+# RStudio files
+*.Rproj
+
+# Praat Collection files (very large, exclude from git)
+praat/*.Collection
+praat/*.Collection2
+praat/*.Collection3
+praat/praat.Collection*
+
+# Temporary files
+*~
+*.swp
+*.tmp
+
+# Compiled R files
+*.Rout
+
+# Knitted output (optional - uncomment if you want to exclude)
+# *.html
+# *.pdf
